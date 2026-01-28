@@ -1,0 +1,1 @@
+(()=>{"use strict";const i=window.wp.blocks,o=window.wp.i18n,r=window.wp.blockEditor,c=window.ReactJSXRuntime,e=JSON.parse('{"UU":"sysbird/sbird-copyright-year-block"}');(0,i.registerBlockType)(e.UU,{edit:function(){return(0,c.jsx)("p",{...(0,r.useBlockProps)(),children:(0,o.__)("XXXX - XXXX","sbird-copyright-year-block")})}})})();

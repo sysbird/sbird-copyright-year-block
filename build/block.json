@@ -1,0 +1,19 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "sysbird/sbird-copyright-year-block",
+  "version": "0.1.0",
+  "title": "sBird Copyright Year Block",
+  "category": "widgets",
+  "icon": "smiley",
+  "description": "Example block scaffolded with Create Block tool.",
+  "example": {},
+  "supports": {
+    "html": false
+  },
+  "textdomain": "sbird-copyright-year-block",
+  "editorScript": "file:./editor.js",
+  "editorStyle": "file:./editor.css",
+  "render": "file:./render.php",
+  "viewScript": "file:./view.js"
+}
